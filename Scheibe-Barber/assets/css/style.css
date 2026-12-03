@@ -79,20 +79,20 @@ nav a:hover {
 }
 
 .produtos li:hover .cabelo {
-	content: url("cabelo-feito.png");
+	content: url("../img/cabelo-feito.png");
 }
 
 .produtos li:hover .barba {
-	content: url("barba-feita.png");
+	content: url("../img/barba-feita.png");
 }
 
 .produtos li:hover .sobrancelha,
 .produtos .sobrancelha:hover {
-	content: url("sombrafeita.png?v=2");
+	content: url("../img/sombrafeita.png?v=2");
 }
 
 .produtos li:hover .cabelobarba {
-	content: url("cabelobarba-feito.png");
+	content: url("../img/cabelobarba-feito.png");
 }
 
 .produtos h2 {
@@ -112,7 +112,7 @@ nav a:hover {
 
 footer {
 	text-align: center;
-	background: url("bg.jpg");
+	background: url("../img/bg.jpg");
 	padding: 40px 0;
 }
 
@@ -432,7 +432,7 @@ td, th {
 	width: 100%;
 	max-width: 230px;
 	aspect-ratio: 432 / 432;
-	background: url("sombrafeita.png") center / contain no-repeat;
+	background: url("../img/sombrafeita.png") center / contain no-repeat;
 }
 
 .sobrancelha-container .sobrancelha {
